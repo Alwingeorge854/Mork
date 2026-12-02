@@ -111,7 +111,7 @@ fun TopBarAfterLogin(
 
 fun signOut(context: Context) {
     val gso = GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN)
-        .requestIdToken("178066863512-8cloahg8c7uln25f7e90ho5n76e7ngdt.apps.googleusercontent.com")
+        .requestIdToken(context.getString(com.example.fit5046a2.R.string.default_web_client_id))
         .requestEmail()
         .build()
 

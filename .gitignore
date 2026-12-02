@@ -65,3 +65,8 @@ ehthumbs.db
 
 # VS Code (if you use it occasionally)
 .vscode/
+
+# Secrets (never commit)
+app/google-services.json
+.env
+secrets.properties

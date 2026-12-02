@@ -1,14 +1,15 @@
 package com.example.fit5046a2.AI
 
 import android.util.Log
+import com.example.fit5046a2.BuildConfig
 import com.google.ai.client.generativeai.GenerativeModel
 import kotlin.collections.isNotEmpty
 import kotlin.collections.takeLast
 
 class GeminiAPI() {
     private val generativeModel = GenerativeModel(
-        modelName = "models/gemini-2.0-flash-001",
-        apiKey = "AIzaSyBQ6I0NlLtN4ynqC5eFX2-CsDVg23h5-wY"
+        modelName = "models/gemini-3.5-flash-lite",
+        apiKey = BuildConfig.GEMINI_API_KEY
     )
     
     suspend fun generateResponse(
