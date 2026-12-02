@@ -1,0 +1,67 @@
+# ========================
+# Android / Kotlin Project
+# ========================
+
+# IDE & OS
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+*.swp
+*.swo
+
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle-wrapper.jar
+.gradle/caches/
+.gradle/daemon/
+.gradle/wrapper/
+
+# Local config
+local.properties
+*.keystore
+
+# Logs
+*.log
+
+# APK / AAB
+*.apk
+*.ap_
+*.aab
+
+# Binary & lock files
+*.lock
+*.bin
+
+# Misc
+*.class
+*.hprof
+
+# IntelliJ
+out/
+gen/
+captures/
+.navigation/
+
+# Kotlin specific
+*.kotlin_module
+
+# Android Studio Navigation Editor
+.navigation/
+
+# Crashlytics / Firebase
+crashlytics-build.properties
+
+# Jetpack Compose preview caches
+.compose-cache/
+
+# Mac & Linux
+Thumbs.db
+ehthumbs.db
+*.orig
+
+# VS Code (if you use it occasionally)
+.vscode/
